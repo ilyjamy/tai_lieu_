@@ -1,0 +1,21 @@
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.vscode/
+.idea/
+.env
+.env.*
+docs/
+.playwright-mcp/
+temp.txt
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
+# Playwright
+/test-results/
+/playwright-report/
+/playwright/.cache/
